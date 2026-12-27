@@ -23,3 +23,12 @@
    - Embed `assets/videos/story-intro-35s.mp4` as an optional opening video modal inside `index.html`, or
    - Build Lesson #2 (e.g., **الزوايا والتوازي — Angles & Parallel Lines**, 2AM Term 2) following the exact same visual system, RTL/LTR math rules, and 5-station architecture.
 3. Keep all generated lessons self-contained so teachers can run them offline on classroom laptops and smartboards.
+
+## Lesson #2 ready for Antigravity: 2AM Mathematics — الزوايا والتوازي
+- **Folder:** `lessons/2am-angles-parallelism/`
+- **Topic:** الزوايا والتوازي — الزوايا المعينة بمستقيمين وقاطع (السنة الثانية متوسط – الفصل الثاني – المقطع 5 هندسة)
+- **Status:** The 6 studio Pixar-style 3D assets and the full curriculum blueprint are ready. `index.html` is **not built yet**.
+- **Files:**
+  - `LESSON-BRIEF.md` — Arabic blueprint: curriculum reminders, the 8-angle pairing table, technical rules, and the 5-station architecture with 10 verified game questions, 4 differentiated shields, and homework. **Read this before building `index.html`.**
+  - `assets/3d/` — 6 optimized textless Pixar-style 3D artworks: `bg_cover_opt.jpg`, `bg_map_opt.jpg`, `bg_bridge_opt.jpg`, `bg_arena_opt.jpg`, `bg_shields_opt.jpg`, `char_boy_robot_opt.jpg` (same schoolboy and robot as Lesson 1).
+- **Next step for Google Antigravity:** Build `lessons/2am-angles-parallelism/index.html` as one offline file, following `LESSON-BRIEF.md` and using Lesson 1 as the visual template, then push to `main`.
